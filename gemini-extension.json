@@ -1,0 +1,10 @@
+{
+  "name": "newslinker-newsroom",
+  "version": "1.1.0",
+  "description": "Search Korean reporting and explore sourced NewsLinker Blocks charts and timelines.",
+  "mcpServers": {
+    "newslinker-newsroom": {
+      "httpUrl": "https://newslinker.co.kr/api/mcp"
+    }
+  }
+}

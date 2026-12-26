@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.nj-a2a/newslinker-newsroom",
+  "title": "NewsLinker Newsroom",
+  "description": "Search Korean news and explore sourced Blocks charts and reporting timelines.",
+  "version": "1.1.0",
+  "websiteUrl": "https://newslinker.co.kr",
+  "repository": {
+    "url": "https://github.com/NJ-A2A/newslinker-newsroom-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://newslinker.co.kr/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://newslinker.co.kr/api/mcp"
+    }
+  ]
+}
