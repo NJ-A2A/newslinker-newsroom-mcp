@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "newslinker-newsroom",
+  "version": "1.1.0",
+  "description": "Search Korean reporting and explore sourced NewsLinker Blocks charts and timelines.",
+  "author": {
+    "name": "NJ LEE",
+    "url": "https://newslinker.co.kr"
+  },
+  "homepage": "https://newslinker.co.kr",
+  "keywords": [
+    "Korean news",
+    "news research",
+    "source tracing",
+    "charts",
+    "timelines"
+  ],
+  "repository": "https://github.com/NJ-A2A/newslinker-newsroom-mcp"
+}
