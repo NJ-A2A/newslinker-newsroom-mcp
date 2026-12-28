@@ -2,6 +2,8 @@
 
 Search Korean reporting, browse ranked news and industry briefs, and trace a story back to its sources. NewsLinker Blocks pairs reported figures with coverage timelines and links to the underlying evidence.
 
+[Tool inputs, permissions, review examples and error handling](TOOLS.md)
+
 ## Install the extension
 
 **Gemini CLI**
