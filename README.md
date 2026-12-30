@@ -2,7 +2,9 @@
 
 Search Korean reporting, browse ranked news and industry briefs, and trace a story back to its sources. NewsLinker Blocks pairs reported figures with coverage timelines and links to the underlying evidence.
 
-[Tool inputs, permissions, review examples and error handling](TOOLS.md)
+한국 뉴스의 첫 보도와 후속 기사를 비교하고, 언론사별 보도 시각과 원문 링크를 확인하는 읽기 전용 MCP 서버입니다.
+
+[한국어 연결 안내](https://newslinker.co.kr/connect?lang=ko) · [Install in your AI app](CONNECT.md) · [Tools and permissions](TOOLS.md)
 
 ## Install the extension
 
@@ -30,6 +32,11 @@ Use `https://newslinker.co.kr/api/mcp` with Streamable HTTP. The public connecto
 | `get_story` | Reports covering a specific event |
 | `visualize_coverage` | Blocks charts, a timeline, and linked evidence |
 | `writing_rules` | Guidance for source-based Korean and Chinese reporting |
+| `analyze_story` | Coverage differences, attributed claims and a timeline. Keep related coverage separate from the event. |
+| `prepare_interview` | Evidence-linked interview questions. No contact or call is made. |
+| `get_insurance_brief` | Korean insurance reporting, dated statistics and policy timelines. |
+| `compare_brand_evidence` | Dated comparisons within a product category. Keep the original unit, metric and source. |
+| `news_trends` | Coverage rankings. Cite the list, position, cutoff in Seoul time and edition link. The ranking measures reporting activity. |
 
 Try asking “Show the NewsLinker Blocks charts and timeline for Korean insurance coverage, with the cited sources.”
 

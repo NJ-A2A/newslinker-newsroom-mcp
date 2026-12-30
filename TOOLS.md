@@ -4,10 +4,10 @@ Use this connector to compare Korean reporting and trace a claim back to the pub
 
 ## Connection and permissions
 
-- Production endpoint `https://newslinker.co.kr/api/mcp` over Streamable HTTP. The compatibility endpoint `https://newslinker.co.kr/mcp` serves the same six tools.
+- Production endpoint `https://newslinker.co.kr/api/mcp` over Streamable HTTP. The compatibility endpoint `https://newslinker.co.kr/mcp` serves the same tools.
 - The public service requires no NewsLinker account, subscription, API key or OAuth scopes. An MCP client may have its own access requirements. No test credentials are needed for the workflows below.
 - Send one JSON-RPC request per HTTP POST with `Content-Type: application/json`. Use `tools/list` to obtain the current argument schemas and annotations. See the [server card](https://newslinker.co.kr/.well-known/newsroom-server-card.json) for supported protocol versions.
-- All six tools are read-only and non-destructive. None performs a sensitive write. They cannot access drafts, edit an outline, send messages, place calls, or publish a story. A link to an action only opens the corresponding page. The separate Blocks connector has different permissions.
+- All eleven tools are read-only and non-destructive. None performs a sensitive write. They cannot access drafts, edit an outline, send messages, place calls, or publish a story. A link to an action only opens the corresponding page. The [Blocks 2.0 connector](https://github.com/NJ-A2A/korea-news-blocks-mcp) provides read-only evidence lookup.
 - Use public search terms. Do not send secrets, personal data, or private manuscripts. NewsLinker processes the supplied arguments to retrieve public records or return editorial guidance. Copies retained in an external app are managed in that app. See the [privacy policy](https://newslinker.co.kr/privacy?lang=ko) and [support page](https://newslinker.co.kr/policies/contact?lang=ko) for data handling and rights requests.
 
 ## Tools
@@ -20,6 +20,11 @@ Use this connector to compare Korean reporting and trace a claim back to the pub
 | `get_story` | Required `event` from a current result, optional `limit`. | Reporting on that event with source references. Some records have only headline metadata. |
 | `visualize_coverage` | Use a returned `event` alone or choose a keyword with `query`, optional `and`, or a `beat`. Try `{"beat":"insurance"}`. | A Korea-time timeline and linked evidence. Charts appear only when there are comparable figures. Text clients can use the structured data without the interactive view. |
 | `writing_rules` | Required `job`. Try `{"job":"draft"}`. | Editorial guidance for the requested writing task. No manuscript is needed. |
+| `analyze_story` | Use a current `event`. Follow `next` and request related evidence separately. | Coverage differences, attributed claims and a timeline. Keep related coverage separate from the event. |
+| `prepare_interview` | Use the same `event` as for the story. | Evidence-linked interview questions. No contact or call is made. |
+| `get_insurance_brief` | Optional `path`. | Korean insurance reporting, dated statistics and policy timelines. |
+| `compare_brand_evidence` | Try `{"category":"두부"}`. | Dated comparisons within a product category. Keep the original unit, metric and source. |
+| `news_trends` | Try `{"limit":3}`. Omit `at` for the latest snapshot. | Coverage rankings. Cite the list, position, cutoff in Seoul time and edition link. The ranking measures reporting activity. |
 
 ## Review workflow
 
