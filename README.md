@@ -16,6 +16,8 @@ Find Korean news, compare how coverage changed and check the numbers against sou
 
 You can still connect anonymously. For account-level usage records, select **Newsroom** and your client when creating a key. Use the client's secure header settings to send `Authorization: Bearer <personal-key>` to the Newsroom endpoint. Never paste a key into a prompt, URL or repository. [How usage is recorded](https://newslinker.co.kr/privacy?lang=ko)
 
+[**Download the dual MCP bundle for Perplexity →**](https://github.com/NJ-A2A/korea-news-blocks-mcp/releases/download/bundle-2027.01.01/newslinker-korea.zip) · [Release notes](https://github.com/NJ-A2A/korea-news-blocks-mcp/releases/tag/bundle-2027.01.01)
+
 ## Install the extension
 
 **Gemini CLI**
