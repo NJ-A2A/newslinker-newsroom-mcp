@@ -1,8 +1,14 @@
 # NewsLinker Newsroom
 
-Search Korean reporting, browse ranked news and industry briefs, and trace a story back to its sources. NewsLinker Blocks pairs reported figures with coverage timelines and links to the underlying evidence.
+Find Korean news, compare how coverage changed and check the numbers against source paragraphs.
 
-한국 뉴스의 첫 보도와 후속 기사를 비교하고, 언론사별 보도 시각과 원문 링크를 확인하는 읽기 전용 MCP 서버입니다.
+[**Compare two reports with NewsLinker Blocks →**](https://blocks.newslinker.co.kr/events/ec343bac6da?utm_source=github_newsroom&utm_medium=readme&utm_campaign=chip_output) · [Connect your AI app](CONNECT.md) · [Get NewsLinker Blocks](https://github.com/NJ-A2A/korea-news-blocks-mcp)
+
+**Did Korean chip production rise or fall?** Compare [a monthly figure](https://blocks.newslinker.co.kr/blocks/ec343bac6da-f9acc7d7?utm_source=github_newsroom&utm_medium=readme&utm_campaign=chip_output) and [an official’s year-over-year estimate](https://blocks.newslinker.co.kr/blocks/ec343bac6da-2078d377?utm_source=github_newsroom&utm_medium=readme&utm_campaign=chip_output). The two reports use different comparison periods. Open the evidence in your browser before connecting an AI app.
+
+뉴스룸에서 보도 흐름을 살펴보고, Blocks에서 수치와 발언이 나온 문단을 확인하세요.
+
+> Search for recent Korean coverage of 반도체. Pick one event, compare the earliest report with a follow-up and cite both outlets. Label any claim you could only find in a headline.
 
 [한국어 연결 안내](https://newslinker.co.kr/connect?lang=ko) · [Install in your AI app](CONNECT.md) · [Tools and permissions](TOOLS.md)
 
@@ -22,7 +28,7 @@ qwen extensions install https://github.com/NJ-A2A/newslinker-newsroom-mcp
 
 **Other MCP clients**
 
-Use `https://newslinker.co.kr/api/mcp` with Streamable HTTP. The public connector is read-only and requires no account. Hosts that support MCP Apps can render the interactive coverage card. The result also contains structured evidence when a client uses a text interface. Charts are available when the sources support a comparison.
+Use `https://newslinker.co.kr/api/mcp` with Streamable HTTP. The connector is read-only. Hosts that support MCP Apps can render the interactive coverage card. The result also contains structured evidence when a client uses a text interface. Charts are available when the sources support a comparison.
 
 | Tool | What it returns |
 | --- | --- |
