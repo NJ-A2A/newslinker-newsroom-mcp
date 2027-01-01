@@ -12,6 +12,10 @@ Find Korean news, compare how coverage changed and check the numbers against sou
 
 [한국어 연결 안내](https://newslinker.co.kr/connect?lang=ko) · [Install in your AI app](CONNECT.md) · [Tools and permissions](TOOLS.md)
 
+**Optional personal access** · [Create a Newsroom key](https://newslinker.co.kr/mcp-access?lang=ko) · [中文说明](https://newslinker.co.kr/mcp-access?lang=zh)
+
+You can still connect anonymously. For account-level usage records, select **Newsroom** and your client when creating a key. Use the client's secure header settings to send `Authorization: Bearer <personal-key>` to the Newsroom endpoint. Never paste a key into a prompt, URL or repository. [How usage is recorded](https://newslinker.co.kr/privacy?lang=ko)
+
 ## Install the extension
 
 **Gemini CLI**
