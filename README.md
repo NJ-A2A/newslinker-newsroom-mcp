@@ -2,7 +2,7 @@
 
 Find Korean news, compare how coverage changed and check the numbers against source paragraphs.
 
-[**Compare two reports with NewsLinker Blocks →**](https://blocks.newslinker.co.kr/events/ec343bac6da?utm_source=github_newsroom&utm_medium=readme&utm_campaign=chip_output) · [Connect your AI app](CONNECT.md) · [Get NewsLinker Blocks](https://github.com/NJ-A2A/korea-news-blocks-mcp)
+[**Compare two reports with NewsLinker Blocks →**](https://blocks.newslinker.co.kr/events/ec343bac6da?utm_source=github_newsroom&utm_medium=readme&utm_campaign=chip_output) · [Connect on NewsLinker](https://newslinker.co.kr/connect?lang=en&utm_source=github_newsroom&utm_medium=readme&utm_campaign=connect#newsroom) · [Get NewsLinker Blocks](https://github.com/NJ-A2A/korea-news-blocks-mcp)
 
 **Did Korean chip production rise or fall?** Compare [a monthly figure](https://blocks.newslinker.co.kr/blocks/ec343bac6da-f9acc7d7?utm_source=github_newsroom&utm_medium=readme&utm_campaign=chip_output) and [an official’s year-over-year estimate](https://blocks.newslinker.co.kr/blocks/ec343bac6da-2078d377?utm_source=github_newsroom&utm_medium=readme&utm_campaign=chip_output). The two reports use different comparison periods. Open the evidence in your browser before connecting an AI app.
 
@@ -10,9 +10,9 @@ Find Korean news, compare how coverage changed and check the numbers against sou
 
 > Search for recent Korean coverage of 반도체. Pick one event, compare the earliest report with a follow-up and cite both outlets. Label any claim you could only find in a headline.
 
-[한국어 연결 안내](https://newslinker.co.kr/connect?lang=ko) · [Install in your AI app](CONNECT.md) · [Tools and permissions](TOOLS.md)
+[한국어 연결 안내](https://newslinker.co.kr/connect?lang=ko&utm_source=github_newsroom&utm_medium=readme&utm_campaign=connect#newsroom) · [Install in your AI app](https://newslinker.co.kr/connect?lang=en&utm_source=github_newsroom&utm_medium=readme&utm_campaign=connect#newsroom) · [Tools and permissions](TOOLS.md)
 
-**Optional personal access** · [Create a Newsroom key](https://newslinker.co.kr/mcp-access?lang=ko) · [中文说明](https://newslinker.co.kr/mcp-access?lang=zh)
+**Optional personal access** · [Connect with your NewsLinker account](https://newslinker.co.kr/connect?lang=ko&utm_source=github_newsroom&utm_medium=readme&utm_campaign=connect#newsroom) · [中文接入](https://newslinker.co.kr/connect?lang=zh&utm_source=github_newsroom&utm_medium=readme&utm_campaign=connect#newsroom)
 
 You can still connect anonymously. For account-level usage records, select **Newsroom** and your client when creating a key. Use the client's secure header settings to send `Authorization: Bearer <personal-key>` to the Newsroom endpoint. Never paste a key into a prompt, URL or repository. [How usage is recorded](https://newslinker.co.kr/privacy?lang=ko)
 
